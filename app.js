@@ -139,7 +139,7 @@
       summary: "Boutique en ligne de mode pour toute la famille, pensée pour une expérience d'achat fluide.",
       description:
         "Il s'agit d'une boutique en ligne qui propose une large gamme de vêtements et d'accessoires pour hommes, femmes et enfants. Conçue pour offrir une expérience d'achat fluide et agréable, la plateforme met à disposition des articles de qualité, alliant confort et style, adaptés à diverses occasions. Le site propose plusieurs catégories de produits, notamment : • Chaussures : des modèles tendance et confortables pour toutes les occasions. • Mode enfant : des tenues adaptées aux différentes saisons, alliant confort et esthétique. • Vêtements pour hommes : un large choix de pantalons, chemises, vestes et pulls pour un look casual ou élégant.",
-      technologies: ["Python", "React JS", "OpenCV", "Docker"],
+      technologies: ["React JS", "TypeScript","Drizzle", "Postgre SQL"],
       image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTKfMOJM6v0ExI7LGn8dSErdmg4T2FxQFBsF_ajSjctJu0STTdBMUEjQg&s=10",
       demoLink: "https://mk-tshop.vercel.app/",
       githubLink: "",
