@@ -166,7 +166,7 @@
         "Menu digital par QR code pour restaurants : plats, catégories et langues gérés en temps réel.",
       description:
         "Durant cette période, un travail a été réalisé sur une application innovante de QR MENU destinée aux restaurants. Ce projet vise à digitaliser et simplifier l'expérience client en permettant aux utilisateurs de scanner un code QR pour accéder directement au menu, sans besoin de support papier. L'application intègre des fonctionnalités personnalisables pour les restaurateurs, comme la gestion des plats, des catégories, des langues et des mises à jour en temps réel. Le rôle a consisté à concevoir une interface intuitive et à développer des solutions performantes pour garantir une expérience fluide et efficace.",
-      technologies: ["HTML", "CSS", "JavaScript", "React"],
+      technologies: ["NextJS", "TailwindCss", "TypeScript","FastAPI", "Python","PostgreSQL"],
       image:
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5ZF-srjMktjJczGsEVMK1XD_Y92SP2WMe2xGawMSjQ&s=10",
       demoLink: "",
@@ -179,7 +179,7 @@
         "Application de gestion pour crèches : présences, activités des enfants et communication avec les parents.",
       description:
         "KOALIZZ, une application dédiée aux crèches. Cette solution vise à améliorer la gestion quotidienne et la communication entre les crèches, les parents et le personnel éducatif. L'application inclut des fonctionnalités telles que le suivi des activités des enfants, la gestion des présences, des notifications en temps réel et des rapports personnalisés. Le rôle a consisté à concevoir et implémenter des outils performants et ergonomiques, permettant de répondre aux besoins spécifiques des crèches tout en facilitant l'expérience utilisateur.",
-      technologies: ["React Native", "TypeScript", "Redux", "Firebase"],
+      technologies: ["React JS", "React Native", "TypeScript", "Redux", "FastAPI"],
       image:
         "https://koalys-kids-learning-hub-c3b5.lovable.app/__l5e/assets-v1/4e66e689-1ae3-4cac-b6d1-e9b558a2488b/koalizz-logo.png",
       fit: "contain",
@@ -193,7 +193,7 @@
         "Plateforme reliant bénévoles, seniors et organisations autour de trois modules dédiés.",
       description:
         "Application proposant trois modules principaux : 1.Application Helper (application bénévole) : pour les personnes qui souhaitent aider, les utilisateurs s'inscrivent d'abord en tant que bénévoles. Ils peuvent alors préciser dans leur profil si et comment ils souhaitent être rémunérés. 2.Application Senior : pour ceux qui recherchent de l'aide, y compris les personnes âgées, les proches attentionnés et les tuteurs légaux. 3.Organisation : pour les coordinateurs de services ambulatoires, les réseaux de quartier, les propriétaires d'entreprise et les organisations.",
-      technologies: ["Vue.js", "Node.js", "MongoDB", "Stripe"],
+      technologies: ["NextJS", "React Native", "Material UI", "FastAPI", "PostgreSQL", "Stripe"],
       image: "https://i.ytimg.com/vi/YtZSQZN3gXQ/hqdefault.jpg",
       demoLink: "https://comii.de/",
       githubLink: "",
@@ -205,7 +205,7 @@
         "Logiciel de caisse complet : stocks, facturation, ventes en temps réel et paiements multiples.",
       description:
         "Conçu pour optimiser la gestion des ventes en magasin. Ce projet vise à fournir une solution complète aux commerçants, avec des fonctionnalités telles que la gestion des stocks, la création de factures, le suivi des ventes en temps réel et l'intégration de différents modes de paiement. Une contribution est apportée au développement d'interfaces intuitives et à l'implémentation d'outils robustes pour répondre aux besoins variés des utilisateurs tout en garantissant une expérience utilisateur fluide.",
-      technologies: ["Angular", "D3.js", "Express", "PostgreSQL"],
+      technologies: ["NextJs", "TailwindCss", "TypeScript", "PostgreSQL"],
       image:
         "https://www.vecteezy.com/vector-art/10138459-pos-letter-technology-logo-design-on-white-background-pos-creative-initials-letter-it-logo-concept-pos-letter-design",
       demoLink: "",
@@ -218,7 +218,7 @@
         "Boutique en ligne de mode pour toute la famille, pensée pour une expérience d'achat fluide.",
       description:
         "Il s'agit d'une boutique en ligne qui propose une large gamme de vêtements et d'accessoires pour hommes, femmes et enfants. Conçue pour offrir une expérience d'achat fluide et agréable, la plateforme met à disposition des articles de qualité, alliant confort et style, adaptés à diverses occasions. Le site propose plusieurs catégories de produits, notamment : • Chaussures : des modèles tendance et confortables pour toutes les occasions. • Mode enfant : des tenues adaptées aux différentes saisons, alliant confort et esthétique. • Vêtements pour hommes : un large choix de pantalons, chemises, vestes et pulls pour un look casual ou élégant.",
-      technologies: ["React JS", "TypeScript", "Drizzle", "Postgre SQL"],
+      technologies: ["React JS", "TailwindCss", "TypeScript", "Drizzle", "Postgre SQL"],
       image:
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTKfMOJM6v0ExI7LGn8dSErdmg4T2FxQFBsF_ajSjctJu0STTdBMUEjQg&s=10",
       demoLink: "https://mk-tshop.vercel.app/",
@@ -231,7 +231,7 @@
         "Application full-stack moderne propulsée par Next.js, TypeScript, Prisma et PostgreSQL.",
       description:
         "plateforme de préparation en ligne aux examens et certifications (langues, management). Elle propose des parcours adaptatifs avec cours, exercices interactifs et examens blancs pour maximiser les scores des candidats.",
-      technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+      technologies: ["Next.js", "TailwindCss", "TypeScript", "Prisma", "PostgreSQL", "NotchPay", "MinIO"],
       image: "./img/4fdd07d6-6553-41cb-a6fd-4187f74a9685.JPG",
       demoLink: "https://holdmyfuture.vercel.app",
       githubLink: "",
