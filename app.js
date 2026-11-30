@@ -167,10 +167,9 @@
       description:
         "Durant cette période, un travail a été réalisé sur une application innovante de QR MENU destinée aux restaurants. Ce projet vise à digitaliser et simplifier l'expérience client en permettant aux utilisateurs de scanner un code QR pour accéder directement au menu, sans besoin de support papier. L'application intègre des fonctionnalités personnalisables pour les restaurateurs, comme la gestion des plats, des catégories, des langues et des mises à jour en temps réel. Le rôle a consisté à concevoir une interface intuitive et à développer des solutions performantes pour garantir une expérience fluide et efficace.",
       technologies: ["NextJS", "TailwindCss", "TypeScript","FastAPI", "Python","PostgreSQL"],
-      image:
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5ZF-srjMktjJczGsEVMK1XD_Y92SP2WMe2xGawMSjQ&s=10",
+      image: "https://gitlab.com/kevmaxsarl/menuqreator/bessodi/-/raw/main/public/images/sign-up-background.jpg?ref_type=heads",
       demoLink: "",
-      githubLink: "",
+      githubLink: "https://gitlab.com/kevmaxsarl/qr-menu/frontend.git",
     },
     {
       subtitle: "Koalizz Direction",
@@ -193,7 +192,7 @@
         "Plateforme reliant bénévoles, seniors et organisations autour de trois modules dédiés.",
       description:
         "Application proposant trois modules principaux : 1.Application Helper (application bénévole) : pour les personnes qui souhaitent aider, les utilisateurs s'inscrivent d'abord en tant que bénévoles. Ils peuvent alors préciser dans leur profil si et comment ils souhaitent être rémunérés. 2.Application Senior : pour ceux qui recherchent de l'aide, y compris les personnes âgées, les proches attentionnés et les tuteurs légaux. 3.Organisation : pour les coordinateurs de services ambulatoires, les réseaux de quartier, les propriétaires d'entreprise et les organisations.",
-      technologies: ["NextJS", "React Native", "Material UI", "FastAPI",, "Python", "PostgreSQL", "Stripe"],
+      technologies: ["NextJS", "React Native", "Material UI", "FastAPI",, "Python", "PostgreSQL"],
       image: "https://i.ytimg.com/vi/YtZSQZN3gXQ/hqdefault.jpg",
       demoLink: "https://comii.de/",
       githubLink: "",
@@ -206,10 +205,21 @@
       description:
         "Conçu pour optimiser la gestion des ventes en magasin. Ce projet vise à fournir une solution complète aux commerçants, avec des fonctionnalités telles que la gestion des stocks, la création de factures, le suivi des ventes en temps réel et l'intégration de différents modes de paiement. Une contribution est apportée au développement d'interfaces intuitives et à l'implémentation d'outils robustes pour répondre aux besoins variés des utilisateurs tout en garantissant une expérience utilisateur fluide.",
       technologies: ["NextJs", "TailwindCss", "TypeScript", "PostgreSQL", "FastAPI", "Nest JS"],
-      image:
-        "https://www.vecteezy.com/vector-art/10138459-pos-letter-technology-logo-design-on-white-background-pos-creative-initials-letter-it-logo-concept-pos-letter-design",
+      image: "./img/logo-primary.svg",
       demoLink: "",
       githubLink: "",
+    },
+     {
+      subtitle: "Bessodi",
+      category: "Restauration Saas · Web App",
+      summary:
+        "Application SaaS de restaurants centralisant la gestion quotidienne d'un établissement : réservations, commandes, stocks, encaissement et équipes dans un seul outil, avec un tableau de bord pour piloter l'activité (CA, marges, plats les plus vendus), fidéliser les clients et automatiser les tâches répétitives. Objectif : moins de dispersion, plus de visibilité et une expérience client plus fluide.",
+      description:
+        "Conçu pour optimiser la gestion des ventes en magasin. Ce projet vise à fournir une solution complète aux commerçants, avec des fonctionnalités telles que la gestion des stocks, la création de factures, le suivi des ventes en temps réel et l'intégration de différents modes de paiement. Une contribution est apportée au développement d'interfaces intuitives et à l'implémentation d'outils robustes pour répondre aux besoins variés des utilisateurs tout en garantissant une expérience utilisateur fluide.",
+      technologies: ["NextJs", "TailwindCss", "TypeScript","Drizzle", "PostgreSQL"],
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5ZF-srjMktjJczGsEVMK1XD_Y92SP2WMe2xGawMSjQ&s=10",
+      demoLink: "",
+      githubLink: "https://gitlab.com/kevmaxsarl/menuqreator/bessodi.git",
     },
     {
       subtitle: "MK&TShop",
