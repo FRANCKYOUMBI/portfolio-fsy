@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Franck Youmbi — Développeur Full Stack</title>
+    <meta
+      name="description"
+      content="Franck Youmbi, développeur Full Stack basé à Yaoundé. Applications web & mobiles modernes avec React, Next.js, Angular, Node.js, NestJS et FastAPI."
+    />
+    <meta name="theme-color" content="#0A0B0F" />
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icônes -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Préchargement -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-inner">
+        <div class="loader-logo">FY<span>.</span></div>
+        <div class="loader-bar"><span></span></div>
+      </div>
+    </div>
+
+    <!-- Curseur & progression -->
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+      <div class="container header-inner">
+        <a href="#hero" class="logo" aria-label="Retour à l'accueil">
+          <span class="logo-mark">FY</span>
+          <span class="logo-text">Franck<span>.</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="#hero" class="nav-link">Accueil</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#skills" class="nav-link">Compétences</a>
+          <a href="#projects" class="nav-link">Projets</a>
+          <a href="#about" class="nav-link">À propos</a>
+        </nav>
+
+        <a href="#contact" class="btn btn-primary btn-sm header-cta magnetic">
+          Discutons <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-nav">
+        <a href="#hero" class="nav-link"><small>01</small>Accueil</a>
+        <a href="#services" class="nav-link"><small>02</small>Services</a>
+        <a href="#skills" class="nav-link"><small>03</small>Compétences</a>
+        <a href="#projects" class="nav-link"><small>04</small>Projets</a>
+        <a href="#about" class="nav-link"><small>05</small>À propos</a>
+        <a href="#contact" class="nav-link"><small>06</small>Contact</a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <a href="mailto:franckyoumbi1@yahoo.com">franckyoumbi1@yahoo.com</a>
+        <a href="tel:+237655198257">+237 655 19 82 57</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="hero" id="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-grid"></div>
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <span class="badge hero-fade" style="--d: 0.1s">
+              <span class="pulse"></span> Disponible pour de nouveaux projets
+            </span>
+
+            <h1 class="hero-title">
+              <span class="line"><span>Franck</span></span>
+              <span class="line"><span class="grad-text">Youmbi.</span></span>
+            </h1>
+
+            <p class="hero-role hero-fade" style="--d: 0.45s">
+              Développeur Full Stack — je conçois
+              <span class="typed" id="typed"></span><span class="caret" aria-hidden="true"></span>
+            </p>
+
+            <p class="hero-text hero-fade" style="--d: 0.55s">
+              Je transforme des idées ambitieuses en produits digitaux performants,
+              élégants et pensés pour vos utilisateurs — de l'interface jusqu'à l'API.
+            </p>
+
+            <div class="hero-actions hero-fade" style="--d: 0.65s">
+              <a href="#projects" class="btn btn-primary magnetic">
+                Voir mes projets <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-ghost magnetic">
+                <i class="fa-regular fa-envelope"></i> Me contacter
+              </a>
+            </div>
+
+            <div class="hero-stats hero-fade" style="--d: 0.8s">
+              <a href="#projects" class="stat">
+                <strong id="statProjects" data-count="0">0</strong>
+                <span>Projets réalisés</span>
+              </a>
+              <div class="stat">
+                <strong data-count="4" data-suffix="+">0</strong>
+                <span>Années d'expérience</span>
+              </div>
+              <a href="#skills" class="stat">
+                <strong id="statTechs" data-count="0">0</strong>
+                <span>Technologies maîtrisées</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual hero-fade" style="--d: 0.3s" aria-hidden="true">
+            <div class="orbit orbit-1">
+              <span class="orb" style="top: 0; left: 50%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" /></span>
+              <span class="orb" style="top: 50%; left: 100%"><img class="invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="" /></span>
+              <span class="orb" style="top: 100%; left: 50%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="" /></span>
+              <span class="orb" style="top: 50%; left: 0"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="" /></span>
+            </div>
+            <div class="orbit orbit-2">
+              <span class="orb" style="top: 0; left: 50%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="" /></span>
+              <span class="orb" style="top: 75%; left: 93.3%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" /></span>
+              <span class="orb" style="top: 75%; left: 6.7%"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" /></span>
+            </div>
+
+            <div class="portrait">
+              <img src="./img/IMG_9283.jpg" alt="Franck Youmbi" />
+            </div>
+
+            <div class="float-card float-card--a">
+              <span class="float-ic"><i class="fa-solid fa-code"></i></span>
+              <div><strong>Full Stack</strong><small>Front · Back · Mobile</small></div>
+            </div>
+            <div class="float-card float-card--b">
+              <span class="float-ic"><i class="fa-solid fa-bolt"></i></span>
+              <div><strong>Performance</strong><small>Code propre & rapide</small></div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#services" class="scroll-indicator" aria-label="Défiler vers le bas">
+          <span class="mouse"><span></span></span>
+        </a>
+      </section>
+
+      <!-- Bandeau technologies -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="marqueeTrack"></div>
+      </div>
+
+      <!-- ================= SERVICES ================= -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-reveal>01 — Services</span>
+              <h2 class="section-title" data-reveal style="--d: 0.08s">
+                Ce que je fais <em>de mieux</em>
+              </h2>
+            </div>
+            <p class="section-desc" data-reveal style="--d: 0.16s">
+              Des solutions complètes et sur mesure, pensées pour la performance,
+              la sécurité et l'expérience utilisateur.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="card service-card spotlight" data-reveal style="--d: 0s">
+              <span class="service-num">01</span>
+              <span class="service-icon"><i class="fa-solid fa-laptop-code"></i></span>
+              <h3>Développement web</h3>
+              <p>Sites et applications web professionnels, rapides et responsives, conçus pour convertir vos visiteurs.</p>
+            </article>
+            <article class="card service-card spotlight" data-reveal style="--d: 0.08s">
+              <span class="service-num">02</span>
+              <span class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></span>
+              <h3>Applications mobiles</h3>
+              <p>Applications Android et jeux légers, avec une expérience fluide et engageante sur tous les écrans.</p>
+            </article>
+            <article class="card service-card spotlight" data-reveal style="--d: 0.16s">
+              <span class="service-num">03</span>
+              <span class="service-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <h3>Solutions métier</h3>
+              <p>Outils digitaux sur mesure pour les PME : gestion, ventes, stocks, facturation et reporting.</p>
+            </article>
+            <article class="card service-card spotlight" data-reveal style="--d: 0.24s">
+              <span class="service-num">04</span>
+              <span class="service-icon"><i class="fa-solid fa-shield-halved"></i></span>
+              <h3>Sécurité</h3>
+              <p>Sécurisation de sites, comptes et applications : bonnes pratiques, audit et protection des données.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= COMPÉTENCES ================= -->
+      <section class="section section--alt" id="skills">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-reveal>02 — Stack & compétences</span>
+              <h2 class="section-title" data-reveal style="--d: 0.08s">
+                Mes outils <em>du quotidien</em>
+              </h2>
+            </div>
+            <p class="section-desc" data-reveal style="--d: 0.16s">
+              Un écosystème moderne, du pixel à la base de données — et les qualités
+              humaines qui font réellement avancer un projet.
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= PROJETS ================= -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-reveal>03 — Projets récents</span>
+              <h2 class="section-title" data-reveal style="--d: 0.08s">
+                Travaux <em>sélectionnés</em>
+              </h2>
+            </div>
+            <p class="section-desc" data-reveal style="--d: 0.16s">
+              Des produits conçus et livrés, du concept à la mise en production.
+              Cliquez sur un projet pour en découvrir les détails.
+            </p>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ================= À PROPOS ================= -->
+      <section class="section section--alt" id="about">
+        <div class="container about-grid">
+          <div class="about-media" data-reveal="left">
+            <div class="about-frame">
+              <img src="./img/IMG_9283.jpg" alt="Portrait de Franck Youmbi" loading="lazy" />
+            </div>
+            <div class="about-badge">
+              <span class="float-ic"><i class="fa-solid fa-location-dot"></i></span>
+              <div><strong>Yaoundé, Cameroun</strong><small>Disponible en remote</small></div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="eyebrow" data-reveal>04 — À propos</span>
+            <h2 class="section-title" data-reveal style="--d: 0.08s">
+              Des idées aux <em>produits concrets</em>
+            </h2>
+
+            <div class="about-text">
+              <p data-reveal style="--d: 0.14s">
+                Passionné par le développement web depuis plus de <strong>5 ans</strong>,
+                je suis développeur <strong>Full Stack</strong> spécialisé dans la création
+                d'applications web modernes et performantes. Mon expertise couvre aussi bien
+                le front-end que le back-end, avec une solide maîtrise des technologies actuelles.
+              </p>
+              <p data-reveal style="--d: 0.2s">
+                Ma motivation : transformer des idées innovantes en solutions digitales concrètes.
+                Je progresse en permanence et reste à l'affût des dernières tendances pour offrir
+                à mes clients les meilleures solutions.
+              </p>
+              <p data-reveal style="--d: 0.26s">
+                <strong>Rigoureux, créatif et orienté résultats</strong>, je m'adapte rapidement
+                aux nouveaux défis et j'apprécie particulièrement le travail en équipe.
+              </p>
+            </div>
+
+            <div class="about-highlights" data-reveal style="--d: 0.3s">
+              <div class="highlight"><strong>4+</strong><span>ans d'expérience</span></div>
+              <div class="highlight"><strong>360°</strong><span>Front & Back-end</span></div>
+              <div class="highlight"><strong>Web</strong><span>& Mobile</span></div>
+            </div>
+
+            <blockquote class="quote" data-reveal style="--d: 0.36s">
+              « Sois toujours fier de toi, quelles que soient les conditions : reste humble,
+              bienveillant, et fais la bonne chose au bon moment. »
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CONTACT ================= -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-reveal>05 — Contact</span>
+              <h2 class="section-title" data-reveal style="--d: 0.08s">
+                Travaillons <em>ensemble</em>
+              </h2>
+            </div>
+            <p class="section-desc" data-reveal style="--d: 0.16s">
+              Un projet, une idée ou une simple question ? Écrivez-moi, je réponds
+              généralement sous 24 heures.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <button type="button" class="contact-card" data-copy="franckyoumbi1@yahoo.com" data-reveal style="--d: 0s">
+                <span class="ic"><i class="fa-regular fa-envelope"></i></span>
+                <div><small>E-mail</small><span>franckyoumbi1@yahoo.com</span></div>
+                <span class="action" title="Copier"><i class="fa-regular fa-copy"></i></span>
+              </button>
+              <a href="tel:+237655198257" class="contact-card" data-reveal style="--d: 0.08s">
+                <span class="ic"><i class="fa-solid fa-phone"></i></span>
+                <div><small>Téléphone</small><span>+237 655 19 82 57</span></div>
+                <span class="action"><i class="fa-solid fa-arrow-right"></i></span>
+              </a>
+              <a href="https://wa.me/237655198257" target="_blank" rel="noopener" class="contact-card" data-reveal style="--d: 0.16s">
+                <span class="ic"><i class="fa-brands fa-whatsapp"></i></span>
+                <div><small>WhatsApp</small><span>Discuter directement</span></div>
+                <span class="action"><i class="fa-solid fa-arrow-right"></i></span>
+              </a>
+              <div class="contact-card" data-reveal style="--d: 0.24s">
+                <span class="ic"><i class="fa-solid fa-location-dot"></i></span>
+                <div><small>Localisation</small><span>Maetur Biteng, Yaoundé — Cameroun</span></div>
+              </div>
+            </div>
+
+            <form class="card form" id="contactForm" novalidate data-reveal style="--d: 0.1s">
+              <div class="field">
+                <input type="text" id="lastName" name="lastName" placeholder=" " autocomplete="family-name" required />
+                <label for="lastName">Nom *</label>
+                <small class="error-msg">Veuillez indiquer votre nom.</small>
+              </div>
+              <div class="field">
+                <input type="text" id="firstName" name="firstName" placeholder=" " autocomplete="given-name" />
+                <label for="firstName">Prénom</label>
+              </div>
+              <div class="field field--full">
+                <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required />
+                <label for="email">Adresse e-mail *</label>
+                <small class="error-msg">Veuillez saisir une adresse e-mail valide.</small>
+              </div>
+              <div class="field field--full field--select">
+                <select id="subject" name="subject" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="web">Développement d'application web</option>
+                  <option value="mobile">Développement d'application mobile</option>
+                  <option value="business">Solution métier sur mesure</option>
+                  <option value="design">Design d'interface (UI/UX)</option>
+                  <option value="other">Autre demande</option>
+                </select>
+                <label for="subject">Sujet *</label>
+                <i class="fa-solid fa-chevron-down chevron" aria-hidden="true"></i>
+                <small class="error-msg">Veuillez choisir un sujet.</small>
+              </div>
+              <div class="field field--full">
+                <textarea id="message" name="message" placeholder=" " rows="6" required></textarea>
+                <label for="message">Votre message *</label>
+                <small class="error-msg">Votre message est vide.</small>
+              </div>
+              <div class="form-foot">
+                <p class="form-note"><i class="fa-solid fa-lock"></i> Vos données restent confidentielles.</p>
+                <button type="submit" class="btn btn-primary magnetic">
+                  Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-cta">
+          <h2 class="footer-big" data-reveal>Un projet <em>en tête ?</em></h2>
+          <a href="mailto:franckyoumbi1@yahoo.com" class="footer-mail" data-reveal style="--d: 0.1s">
+            franckyoumbi1@yahoo.com <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <a href="#hero" class="logo">
+            <span class="logo-mark">FY</span>
+            <span class="logo-text">Franck Youmbi<span>.</span></span>
+          </a>
+
+          <!-- Remplacez les "#" par vos vrais liens -->
+          <div class="socials">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+
+          <p class="copyright">© <span id="year">2026</span> Franck Youmbi. Tous droits réservés.</p>
+
+          <a href="#hero" class="icon-btn back-top" aria-label="Retour en haut">
+            <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= TIROIR PROJET ================= -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+      <div class="drawer-head">
+        <span class="drawer-count" id="drawerCount">01 / 06</span>
+        <button class="icon-btn" id="drawerClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="drawer-body" id="drawerBody">
+        <div class="drawer-img"><img id="drawerImg" src="" alt="" /></div>
+        <p class="project-cat" id="drawerCat"></p>
+        <h3 class="drawer-title" id="drawerTitle"></h3>
+        <p class="drawer-desc" id="drawerDesc"></p>
+        <h4 class="drawer-label">Technologies utilisées</h4>
+        <div class="tags" id="drawerTags"></div>
+        <div class="drawer-links">
+          <a id="drawerDemo" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+            Voir la démo <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a id="drawerCode" class="btn btn-ghost" href="#" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i> Code source
+          </a>
+        </div>
+      </div>
+      <div class="drawer-foot">
+        <button class="drawer-nav" id="drawerPrev"><i class="fa-solid fa-arrow-left"></i> Précédent</button>
+        <button class="drawer-nav" id="drawerNext">Suivant <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </aside>
+
+    <!-- Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <i class="fa-solid fa-circle-check"></i><span id="toastText"></span>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
