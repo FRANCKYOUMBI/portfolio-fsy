@@ -179,7 +179,7 @@
         "Application de gestion pour crèches : présences, activités des enfants et communication avec les parents.",
       description:
         "KOALIZZ, une application dédiée aux crèches. Cette solution vise à améliorer la gestion quotidienne et la communication entre les crèches, les parents et le personnel éducatif. L'application inclut des fonctionnalités telles que le suivi des activités des enfants, la gestion des présences, des notifications en temps réel et des rapports personnalisés. Le rôle a consisté à concevoir et implémenter des outils performants et ergonomiques, permettant de répondre aux besoins spécifiques des crèches tout en facilitant l'expérience utilisateur.",
-      technologies: ["React JS", "React Native", "TypeScript", "Redux", "FastAPI"],
+      technologies: ["React JS", "React Native", "TypeScript", "Redux", "FastAPI", "Python", "PostgreSQL"],
       image:
         "https://koalys-kids-learning-hub-c3b5.lovable.app/__l5e/assets-v1/4e66e689-1ae3-4cac-b6d1-e9b558a2488b/koalizz-logo.png",
       fit: "contain",
@@ -193,7 +193,7 @@
         "Plateforme reliant bénévoles, seniors et organisations autour de trois modules dédiés.",
       description:
         "Application proposant trois modules principaux : 1.Application Helper (application bénévole) : pour les personnes qui souhaitent aider, les utilisateurs s'inscrivent d'abord en tant que bénévoles. Ils peuvent alors préciser dans leur profil si et comment ils souhaitent être rémunérés. 2.Application Senior : pour ceux qui recherchent de l'aide, y compris les personnes âgées, les proches attentionnés et les tuteurs légaux. 3.Organisation : pour les coordinateurs de services ambulatoires, les réseaux de quartier, les propriétaires d'entreprise et les organisations.",
-      technologies: ["NextJS", "React Native", "Material UI", "FastAPI", "PostgreSQL", "Stripe"],
+      technologies: ["NextJS", "React Native", "Material UI", "FastAPI",, "Python", "PostgreSQL", "Stripe"],
       image: "https://i.ytimg.com/vi/YtZSQZN3gXQ/hqdefault.jpg",
       demoLink: "https://comii.de/",
       githubLink: "",
@@ -205,7 +205,7 @@
         "Logiciel de caisse complet : stocks, facturation, ventes en temps réel et paiements multiples.",
       description:
         "Conçu pour optimiser la gestion des ventes en magasin. Ce projet vise à fournir une solution complète aux commerçants, avec des fonctionnalités telles que la gestion des stocks, la création de factures, le suivi des ventes en temps réel et l'intégration de différents modes de paiement. Une contribution est apportée au développement d'interfaces intuitives et à l'implémentation d'outils robustes pour répondre aux besoins variés des utilisateurs tout en garantissant une expérience utilisateur fluide.",
-      technologies: ["NextJs", "TailwindCss", "TypeScript", "PostgreSQL"],
+      technologies: ["NextJs", "TailwindCss", "TypeScript", "PostgreSQL", "FastAPI", "Nest JS"],
       image:
         "https://www.vecteezy.com/vector-art/10138459-pos-letter-technology-logo-design-on-white-background-pos-creative-initials-letter-it-logo-concept-pos-letter-design",
       demoLink: "",
