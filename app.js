@@ -7,11 +7,25 @@
   /* ---------- Utilitaires ---------- */
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const prefersReduced = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  const finePointer = window.matchMedia(
+    "(hover: hover) and (pointer: fine)",
+  ).matches;
 
   const escapeHTML = (str = "") =>
-    String(str).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    String(str).replace(
+      /[&<>"']/g,
+      (c) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[c],
+    );
 
   const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/";
   const dev = (name, v = "original") => `${DEVICON}${name}/${name}-${v}.svg`;
@@ -33,10 +47,20 @@
         { name: "Tailwind CSS", img: dev("tailwindcss"), c: "#38BDF8" },
         { name: "JavaScript", img: dev("javascript"), c: "#F7DF1E" },
         { name: "TypeScript", img: dev("typescript"), c: "#3178C6" },
-        { name: "Angular", img: [dev("angular"), dev("angularjs")], c: "#DD0031" },
+        {
+          name: "Angular",
+          img: [dev("angular"), dev("angularjs")],
+          c: "#DD0031",
+        },
         { name: "React.js", img: dev("react"), c: "#61DAFB", anim: "spin" },
         { name: "Next.js", img: dev("nextjs"), c: "#FFFFFF", invert: true },
-        { name: "Interface utilisateur", fa: "fa-solid fa-wand-magic-sparkles", c: "#FF8A3D", anim: "wiggle", tech: false },
+        {
+          name: "Interface utilisateur",
+          fa: "fa-solid fa-wand-magic-sparkles",
+          c: "#FF8A3D",
+          anim: "wiggle",
+          tech: false,
+        },
       ],
     },
     {
@@ -45,7 +69,11 @@
       span: 5,
       items: [
         { name: "Node.js", img: dev("nodejs"), c: "#5FA04E" },
-        { name: "Nest.js", img: [dev("nestjs"), dev("nestjs", "plain")], c: "#E0234E" },
+        {
+          name: "Nest.js",
+          img: [dev("nestjs"), dev("nestjs", "plain")],
+          c: "#E0234E",
+        },
         { name: "Python", img: dev("python"), c: "#3776AB" },
         { name: "FastAPI", img: dev("fastapi"), c: "#009688" },
       ],
@@ -56,9 +84,22 @@
       span: 7,
       items: [
         { name: "Prisma", img: dev("prisma"), c: "#A5B4FC", invert: true },
-        { name: "Drizzle ORM", fa: "fa-solid fa-droplet", c: "#C5F74F", anim: "beat" },
-        { name: "SQLAlchemy", img: [dev("sqlalchemy"), dev("sqlalchemy", "plain")], c: "#D71F00" },
-        { name: "Firebase", img: [dev("firebase"), dev("firebase", "plain")], c: "#FFCA28" },
+        {
+          name: "Drizzle ORM",
+          fa: "fa-solid fa-droplet",
+          c: "#C5F74F",
+          anim: "beat",
+        },
+        {
+          name: "SQLAlchemy",
+          img: [dev("sqlalchemy"), dev("sqlalchemy", "plain")],
+          c: "#D71F00",
+        },
+        {
+          name: "Firebase",
+          img: [dev("firebase"), dev("firebase", "plain")],
+          c: "#FFCA28",
+        },
         { name: "Supabase", img: dev("supabase"), c: "#3ECF8E" },
         { name: "PostgreSQL", img: dev("postgresql"), c: "#4169E1" },
       ],
@@ -70,7 +111,13 @@
       items: [
         { name: "GitHub", img: dev("github"), c: "#FFFFFF", invert: true },
         { name: "GitLab", img: dev("gitlab"), c: "#FC6D26" },
-        { name: "Conception d'applications", fa: "fa-solid fa-diagram-project", c: "#FFB547", anim: "beat", tech: false },
+        {
+          name: "Conception d'applications",
+          fa: "fa-solid fa-diagram-project",
+          c: "#FFB547",
+          anim: "beat",
+          tech: false,
+        },
       ],
     },
     {
@@ -78,10 +125,34 @@
       icon: "fa-solid fa-heart",
       span: 7,
       items: [
-        { name: "Résolution de problèmes", fa: "fa-solid fa-puzzle-piece", c: "#FF5A36", anim: "wiggle", tech: false },
-        { name: "Gestion de projet", fa: "fa-solid fa-list-check", c: "#FFB547", anim: "beat", tech: false },
-        { name: "Travail d'équipe", fa: "fa-solid fa-people-group", c: "#FF8A3D", anim: "beat", tech: false },
-        { name: "Adaptabilité", fa: "fa-solid fa-arrows-rotate", c: "#FF5A36", anim: "spin", tech: false },
+        {
+          name: "Résolution de problèmes",
+          fa: "fa-solid fa-puzzle-piece",
+          c: "#FF5A36",
+          anim: "wiggle",
+          tech: false,
+        },
+        {
+          name: "Gestion de projet",
+          fa: "fa-solid fa-list-check",
+          c: "#FFB547",
+          anim: "beat",
+          tech: false,
+        },
+        {
+          name: "Travail d'équipe",
+          fa: "fa-solid fa-people-group",
+          c: "#FF8A3D",
+          anim: "beat",
+          tech: false,
+        },
+        {
+          name: "Adaptabilité",
+          fa: "fa-solid fa-arrows-rotate",
+          c: "#FF5A36",
+          anim: "spin",
+          tech: false,
+        },
       ],
     },
   ];
@@ -91,22 +162,26 @@
     {
       subtitle: "QR MENU",
       category: "Restauration · Web App",
-      summary: "Menu digital par QR code pour restaurants : plats, catégories et langues gérés en temps réel.",
+      summary:
+        "Menu digital par QR code pour restaurants : plats, catégories et langues gérés en temps réel.",
       description:
         "Durant cette période, un travail a été réalisé sur une application innovante de QR MENU destinée aux restaurants. Ce projet vise à digitaliser et simplifier l'expérience client en permettant aux utilisateurs de scanner un code QR pour accéder directement au menu, sans besoin de support papier. L'application intègre des fonctionnalités personnalisables pour les restaurateurs, comme la gestion des plats, des catégories, des langues et des mises à jour en temps réel. Le rôle a consisté à concevoir une interface intuitive et à développer des solutions performantes pour garantir une expérience fluide et efficace.",
       technologies: ["HTML", "CSS", "JavaScript", "React"],
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5ZF-srjMktjJczGsEVMK1XD_Y92SP2WMe2xGawMSjQ&s=10",
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5ZF-srjMktjJczGsEVMK1XD_Y92SP2WMe2xGawMSjQ&s=10",
       demoLink: "",
       githubLink: "",
     },
     {
       subtitle: "Koalizz Direction",
       category: "Petite enfance · Mobile & Web",
-      summary: "Application de gestion pour crèches : présences, activités des enfants et communication avec les parents.",
+      summary:
+        "Application de gestion pour crèches : présences, activités des enfants et communication avec les parents.",
       description:
         "KOALIZZ, une application dédiée aux crèches. Cette solution vise à améliorer la gestion quotidienne et la communication entre les crèches, les parents et le personnel éducatif. L'application inclut des fonctionnalités telles que le suivi des activités des enfants, la gestion des présences, des notifications en temps réel et des rapports personnalisés. Le rôle a consisté à concevoir et implémenter des outils performants et ergonomiques, permettant de répondre aux besoins spécifiques des crèches tout en facilitant l'expérience utilisateur.",
       technologies: ["React Native", "TypeScript", "Redux", "Firebase"],
-      image: "https://koalys-kids-learning-hub-c3b5.lovable.app/__l5e/assets-v1/4e66e689-1ae3-4cac-b6d1-e9b558a2488b/koalizz-logo.png",
+      image:
+        "https://koalys-kids-learning-hub-c3b5.lovable.app/__l5e/assets-v1/4e66e689-1ae3-4cac-b6d1-e9b558a2488b/koalizz-logo.png",
       fit: "contain",
       demoLink: "",
       githubLink: "",
@@ -114,7 +189,8 @@
     {
       subtitle: "Comii Helfer",
       category: "Plateforme d'entraide",
-      summary: "Plateforme reliant bénévoles, seniors et organisations autour de trois modules dédiés.",
+      summary:
+        "Plateforme reliant bénévoles, seniors et organisations autour de trois modules dédiés.",
       description:
         "Application proposant trois modules principaux : 1.Application Helper (application bénévole) : pour les personnes qui souhaitent aider, les utilisateurs s'inscrivent d'abord en tant que bénévoles. Ils peuvent alors préciser dans leur profil si et comment ils souhaitent être rémunérés. 2.Application Senior : pour ceux qui recherchent de l'aide, y compris les personnes âgées, les proches attentionnés et les tuteurs légaux. 3.Organisation : pour les coordinateurs de services ambulatoires, les réseaux de quartier, les propriétaires d'entreprise et les organisations.",
       technologies: ["Vue.js", "Node.js", "MongoDB", "Stripe"],
@@ -125,31 +201,36 @@
     {
       subtitle: "POS (Point Of Sales)",
       category: "Retail · Logiciel métier",
-      summary: "Logiciel de caisse complet : stocks, facturation, ventes en temps réel et paiements multiples.",
+      summary:
+        "Logiciel de caisse complet : stocks, facturation, ventes en temps réel et paiements multiples.",
       description:
         "Conçu pour optimiser la gestion des ventes en magasin. Ce projet vise à fournir une solution complète aux commerçants, avec des fonctionnalités telles que la gestion des stocks, la création de factures, le suivi des ventes en temps réel et l'intégration de différents modes de paiement. Une contribution est apportée au développement d'interfaces intuitives et à l'implémentation d'outils robustes pour répondre aux besoins variés des utilisateurs tout en garantissant une expérience utilisateur fluide.",
       technologies: ["Angular", "D3.js", "Express", "PostgreSQL"],
-      image: "https://www.vecteezy.com/vector-art/10138459-pos-letter-technology-logo-design-on-white-background-pos-creative-initials-letter-it-logo-concept-pos-letter-design",
+      image:
+        "https://www.vecteezy.com/vector-art/10138459-pos-letter-technology-logo-design-on-white-background-pos-creative-initials-letter-it-logo-concept-pos-letter-design",
       demoLink: "",
       githubLink: "",
     },
     {
       subtitle: "MK&TShop",
       category: "E-commerce",
-      summary: "Boutique en ligne de mode pour toute la famille, pensée pour une expérience d'achat fluide.",
+      summary:
+        "Boutique en ligne de mode pour toute la famille, pensée pour une expérience d'achat fluide.",
       description:
         "Il s'agit d'une boutique en ligne qui propose une large gamme de vêtements et d'accessoires pour hommes, femmes et enfants. Conçue pour offrir une expérience d'achat fluide et agréable, la plateforme met à disposition des articles de qualité, alliant confort et style, adaptés à diverses occasions. Le site propose plusieurs catégories de produits, notamment : • Chaussures : des modèles tendance et confortables pour toutes les occasions. • Mode enfant : des tenues adaptées aux différentes saisons, alliant confort et esthétique. • Vêtements pour hommes : un large choix de pantalons, chemises, vestes et pulls pour un look casual ou élégant.",
-      technologies: ["React JS", "TypeScript","Drizzle", "Postgre SQL"],
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTKfMOJM6v0ExI7LGn8dSErdmg4T2FxQFBsF_ajSjctJu0STTdBMUEjQg&s=10",
+      technologies: ["React JS", "TypeScript", "Drizzle", "Postgre SQL"],
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTKfMOJM6v0ExI7LGn8dSErdmg4T2FxQFBsF_ajSjctJu0STTdBMUEjQg&s=10",
       demoLink: "https://mk-tshop.vercel.app/",
       githubLink: "",
     },
     {
       subtitle: "HoldMyFuture",
       category: "Full-stack · Web App",
-      summary: "Application full-stack moderne propulsée par Next.js, TypeScript, Prisma et PostgreSQL.",
+      summary:
+        "Application full-stack moderne propulsée par Next.js, TypeScript, Prisma et PostgreSQL.",
       description:
-        "Application full-stack moderne développée avec Next.js et TypeScript, s'appuyant sur Prisma comme ORM et PostgreSQL comme base de données.",
+        "plateforme de préparation en ligne aux examens et certifications (langues, management). Elle propose des parcours adaptatifs avec cours, exercices interactifs et examens blancs pour maximiser les scores des candidats.",
       technologies: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
       image: "./img/4fdd07d6-6553-41cb-a6fd-4187f74a9685.JPG",
       demoLink: "https://holdmyfuture.vercel.app",
@@ -179,11 +260,13 @@
       i.setAttribute("aria-hidden", "true");
       img.replaceWith(i);
     },
-    true
+    true,
   );
 
   const iconMarkup = (item) =>
-    item.img ? iconImg(item.img, item.name, item.invert ? "invert" : "") : `<i class="${item.fa}" aria-hidden="true"></i>`;
+    item.img
+      ? iconImg(item.img, item.name, item.invert ? "invert" : "")
+      : `<i class="${item.fa}" aria-hidden="true"></i>`;
 
   /* ---------- Rendu : compétences ---------- */
   function renderSkills() {
@@ -222,9 +305,14 @@
   function renderMarquee() {
     const track = $("#marqueeTrack");
     if (!track) return;
-    const techs = skillGroups.flatMap((g) => g.items).filter((i) => i.tech !== false);
+    const techs = skillGroups
+      .flatMap((g) => g.items)
+      .filter((i) => i.tech !== false);
     const group = techs
-      .map((t) => `<span class="marquee-item" style="--c:${t.c}">${iconMarkup(t)}${escapeHTML(t.name)}</span>`)
+      .map(
+        (t) =>
+          `<span class="marquee-item" style="--c:${t.c}">${iconMarkup(t)}${escapeHTML(t.name)}</span>`,
+      )
       .join("");
     track.innerHTML = `<div class="marquee-group">${group}</div><div class="marquee-group">${group}</div>`;
   }
@@ -248,9 +336,12 @@
           <span class="project-cat">${escapeHTML(p.category)}</span>
           <h3 class="project-title">${escapeHTML(p.subtitle)}</h3>
           <p class="project-excerpt">${escapeHTML(p.summary)}</p>
-          <div class="tags">${p.technologies.slice(0, 4).map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join("")}</div>
+          <div class="tags">${p.technologies
+            .slice(0, 4)
+            .map((t) => `<span class="tag">${escapeHTML(t)}</span>`)
+            .join("")}</div>
         </div>
-      </article>`
+      </article>`,
       )
       .join("");
 
@@ -283,23 +374,24 @@
   let lastFocus = null;
 
   function formatDescription(text) {
-    return text
-      .replace(/\s•\s/g, "\n• ")
-      .replace(/\s(\d)\.\s?/g, "\n$1. ");
+    return text.replace(/\s•\s/g, "\n• ").replace(/\s(\d)\.\s?/g, "\n$1. ");
   }
 
   function fillDrawer() {
     const p = projectsData[currentProject];
     const total = projectsData.length;
 
-    $("#drawerCount").textContent = `${String(currentProject + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+    $("#drawerCount").textContent =
+      `${String(currentProject + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
     $("#drawerImg").src = p.image;
     $("#drawerImg").alt = p.subtitle;
     $(".drawer-img").classList.toggle("is-contain", p.fit === "contain");
     $("#drawerCat").textContent = p.category;
     $("#drawerTitle").textContent = p.subtitle;
     $("#drawerDesc").textContent = formatDescription(p.description);
-    $("#drawerTags").innerHTML = p.technologies.map((t) => `<span class="tag">${escapeHTML(t)}</span>`).join("");
+    $("#drawerTags").innerHTML = p.technologies
+      .map((t) => `<span class="tag">${escapeHTML(t)}</span>`)
+      .join("");
 
     const demo = $("#drawerDemo");
     const code = $("#drawerCode");
@@ -350,20 +442,29 @@
   const mobileMenu = $("#mobileMenu");
 
   function toggleMenu(force) {
-    const open = typeof force === "boolean" ? force : !mobileMenu.classList.contains("is-open");
+    const open =
+      typeof force === "boolean"
+        ? force
+        : !mobileMenu.classList.contains("is-open");
     mobileMenu.classList.toggle("is-open", open);
     burger.classList.toggle("is-open", open);
     burger.setAttribute("aria-expanded", String(open));
-    burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    burger.setAttribute(
+      "aria-label",
+      open ? "Fermer le menu" : "Ouvrir le menu",
+    );
     mobileMenu.setAttribute("aria-hidden", String(!open));
     lockScroll("menu", open);
     if (open) header.classList.remove("is-hidden");
   }
 
   burger.addEventListener("click", () => toggleMenu());
-  $$(".mobile-nav a").forEach((a) => a.addEventListener("click", () => toggleMenu(false)));
+  $$(".mobile-nav a").forEach((a) =>
+    a.addEventListener("click", () => toggleMenu(false)),
+  );
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 1024 && mobileMenu.classList.contains("is-open")) toggleMenu(false);
+    if (window.innerWidth > 1024 && mobileMenu.classList.contains("is-open"))
+      toggleMenu(false);
   });
 
   /* ---------- Clavier global ---------- */
@@ -404,7 +505,7 @@
         ticking = true;
       }
     },
-    { passive: true }
+    { passive: true },
   );
 
   function initActiveLinks() {
@@ -415,10 +516,15 @@
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const id = entry.target.id;
-          links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === `#${id}`));
+          links.forEach((l) =>
+            l.classList.toggle(
+              "is-active",
+              l.getAttribute("href") === `#${id}`,
+            ),
+          );
         });
       },
-      { rootMargin: "-45% 0px -50% 0px" }
+      { rootMargin: "-45% 0px -50% 0px" },
     );
     sections.forEach((s) => io.observe(s));
   }
@@ -438,14 +544,18 @@
           el.classList.add("is-visible");
           io.unobserve(el);
           // Une fois l'animation terminée, on rend la main aux effets de survol
-          const d = parseFloat(getComputedStyle(el).getPropertyValue("--d")) || 0;
-          setTimeout(() => {
-            el.removeAttribute("data-reveal");
-            el.classList.remove("is-visible");
-          }, 1100 + d * 1000);
+          const d =
+            parseFloat(getComputedStyle(el).getPropertyValue("--d")) || 0;
+          setTimeout(
+            () => {
+              el.removeAttribute("data-reveal");
+              el.classList.remove("is-visible");
+            },
+            1100 + d * 1000,
+          );
         });
       },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
     );
     items.forEach((el) => io.observe(el));
   }
@@ -454,7 +564,13 @@
   function initTyped() {
     const el = $("#typed");
     if (!el) return;
-    const words = ["des applications web", "des API robustes", "des interfaces soignées", "des apps mobiles", "des solutions métier"];
+    const words = [
+      "des applications web",
+      "des API robustes",
+      "des interfaces soignées",
+      "des apps mobiles",
+      "des solutions métier",
+    ];
     if (prefersReduced) {
       el.textContent = words[0];
       return;
@@ -512,7 +628,7 @@
           io.unobserve(entry.target);
         });
       },
-      { threshold: 0.6 }
+      { threshold: 0.6 },
     );
     $$("[data-count]").forEach((el) => io.observe(el));
   }
@@ -557,9 +673,12 @@
       my = e.clientY;
       document.body.classList.add("has-cursor");
     });
-    document.addEventListener("pointerleave", () => document.body.classList.remove("has-cursor"));
+    document.addEventListener("pointerleave", () =>
+      document.body.classList.remove("has-cursor"),
+    );
 
-    const hoverSel = "a, button, [role='button'], input, select, textarea, .skill-tile";
+    const hoverSel =
+      "a, button, [role='button'], input, select, textarea, .skill-tile";
     document.addEventListener("pointerover", (e) => {
       cursor.classList.toggle("is-hover", !!e.target.closest(hoverSel));
     });
@@ -619,13 +738,15 @@
       message: (v) => v.trim().length > 0,
     };
 
-    const setError = (id, hasError) => $(`#${id}`).closest(".field").classList.toggle("is-error", hasError);
+    const setError = (id, hasError) =>
+      $(`#${id}`).closest(".field").classList.toggle("is-error", hasError);
 
     Object.keys(rules).forEach((id) => {
       const el = $(`#${id}`);
       const evt = el.tagName === "SELECT" ? "change" : "input";
       el.addEventListener(evt, () => {
-        if (el.closest(".field").classList.contains("is-error")) setError(id, !rules[id](el.value));
+        if (el.closest(".field").classList.contains("is-error"))
+          setError(id, !rules[id](el.value));
       });
     });
 
@@ -642,7 +763,10 @@
 
       if (firstInvalid) {
         firstInvalid.focus();
-        showToast("Merci de compléter les champs obligatoires", "fa-circle-exclamation");
+        showToast(
+          "Merci de compléter les champs obligatoires",
+          "fa-circle-exclamation",
+        );
         return;
       }
 
@@ -669,7 +793,10 @@
 
       window.location.href = `mailto:${toEmail}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
       form.reset();
-      showToast("Votre client mail s'ouvre — il ne reste plus qu'à envoyer !", "fa-paper-plane");
+      showToast(
+        "Votre client mail s'ouvre — il ne reste plus qu'à envoyer !",
+        "fa-paper-plane",
+      );
     });
   }
 
@@ -694,7 +821,9 @@
   renderMarquee();
   renderProjects();
 
-  const techCount = skillGroups.flatMap((g) => g.items).filter((i) => i.tech !== false).length;
+  const techCount = skillGroups
+    .flatMap((g) => g.items)
+    .filter((i) => i.tech !== false).length;
   $("#statProjects").dataset.count = projectsData.length;
   $("#statTechs").dataset.count = techCount;
   $("#year").textContent = new Date().getFullYear();
